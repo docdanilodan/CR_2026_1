@@ -1,0 +1,297 @@
+{
+  "company": "GRUPPO ALPE S.R.L.",
+  "location": "MARIANO COMENSE CO",
+  "census_code": "0000010929770963",
+  "periods": [
+    "2026-03"
+  ],
+  "by_period": [
+    {
+      "period": "2026-03",
+      "operating_accorded": 1577347,
+      "used": 1453303,
+      "overdrawn": 2225,
+      "saturation": 92.13590921972147,
+      "banks": 6
+    }
+  ],
+  "banks_latest": [
+    {
+      "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+      "accorded": 527788.0,
+      "operating_accorded": 527788.0,
+      "used": 404334.0,
+      "overdrawn": 0.0,
+      "guaranteed": 0.0,
+      "saturation": 76.6091688329405
+    },
+    {
+      "bank": "BANCA CENTROPADANA CREDITO COOPERATIVO SOCIETA' COOPERATIVA",
+      "accorded": 342654.0,
+      "operating_accorded": 342654.0,
+      "used": 342484.0,
+      "overdrawn": 0.0,
+      "guaranteed": 0.0,
+      "saturation": 99.95038727112481
+    },
+    {
+      "bank": "INTESA SANPAOLO S.P.A.",
+      "accorded": 300000.0,
+      "operating_accorded": 300000.0,
+      "used": 299666.0,
+      "overdrawn": 1331.0,
+      "guaranteed": 0.0,
+      "saturation": 99.88866666666667
+    },
+    {
+      "bank": "BANCO BPM SOCIETA' PER AZIONI",
+      "accorded": 251030.0,
+      "operating_accorded": 251030.0,
+      "used": 251875.0,
+      "overdrawn": 894.0,
+      "guaranteed": 0.0,
+      "saturation": 100.33661315380631
+    },
+    {
+      "bank": "BCC DI MILANO SOCIETA' COOPERATIVA",
+      "accorded": 100000.0,
+      "operating_accorded": 100000.0,
+      "used": 99069.0,
+      "overdrawn": 0.0,
+      "guaranteed": 0.0,
+      "saturation": 99.069
+    },
+    {
+      "bank": "BANCA IFIS SPA",
+      "accorded": 55875.0,
+      "operating_accorded": 55875.0,
+      "used": 55875.0,
+      "overdrawn": 0.0,
+      "guaranteed": 0.0,
+      "saturation": 100.0
+    }
+  ],
+  "guarantees_latest": [
+    {
+      "bank": "INTESA SANPAOLO S.P.A.",
+      "value": 1010000.0,
+      "guaranteed_amount": 749165.0
+    },
+    {
+      "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+      "value": 519363.0,
+      "guaranteed_amount": 473697.0
+    }
+  ],
+  "rankings": {
+    "operating_accorded": [
+      {
+        "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+        "accorded": 527788.0,
+        "operating_accorded": 527788.0,
+        "used": 404334.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 76.6091688329405
+      },
+      {
+        "bank": "BANCA CENTROPADANA CREDITO COOPERATIVO SOCIETA' COOPERATIVA",
+        "accorded": 342654.0,
+        "operating_accorded": 342654.0,
+        "used": 342484.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.95038727112481
+      },
+      {
+        "bank": "INTESA SANPAOLO S.P.A.",
+        "accorded": 300000.0,
+        "operating_accorded": 300000.0,
+        "used": 299666.0,
+        "overdrawn": 1331.0,
+        "guaranteed": 0.0,
+        "saturation": 99.88866666666667
+      },
+      {
+        "bank": "BANCO BPM SOCIETA' PER AZIONI",
+        "accorded": 251030.0,
+        "operating_accorded": 251030.0,
+        "used": 251875.0,
+        "overdrawn": 894.0,
+        "guaranteed": 0.0,
+        "saturation": 100.33661315380631
+      },
+      {
+        "bank": "BCC DI MILANO SOCIETA' COOPERATIVA",
+        "accorded": 100000.0,
+        "operating_accorded": 100000.0,
+        "used": 99069.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.069
+      },
+      {
+        "bank": "BANCA IFIS SPA",
+        "accorded": 55875.0,
+        "operating_accorded": 55875.0,
+        "used": 55875.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 100.0
+      }
+    ],
+    "used": [
+      {
+        "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+        "accorded": 527788.0,
+        "operating_accorded": 527788.0,
+        "used": 404334.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 76.6091688329405
+      },
+      {
+        "bank": "BANCA CENTROPADANA CREDITO COOPERATIVO SOCIETA' COOPERATIVA",
+        "accorded": 342654.0,
+        "operating_accorded": 342654.0,
+        "used": 342484.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.95038727112481
+      },
+      {
+        "bank": "INTESA SANPAOLO S.P.A.",
+        "accorded": 300000.0,
+        "operating_accorded": 300000.0,
+        "used": 299666.0,
+        "overdrawn": 1331.0,
+        "guaranteed": 0.0,
+        "saturation": 99.88866666666667
+      },
+      {
+        "bank": "BANCO BPM SOCIETA' PER AZIONI",
+        "accorded": 251030.0,
+        "operating_accorded": 251030.0,
+        "used": 251875.0,
+        "overdrawn": 894.0,
+        "guaranteed": 0.0,
+        "saturation": 100.33661315380631
+      },
+      {
+        "bank": "BCC DI MILANO SOCIETA' COOPERATIVA",
+        "accorded": 100000.0,
+        "operating_accorded": 100000.0,
+        "used": 99069.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.069
+      },
+      {
+        "bank": "BANCA IFIS SPA",
+        "accorded": 55875.0,
+        "operating_accorded": 55875.0,
+        "used": 55875.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 100.0
+      }
+    ],
+    "overdrawn": [
+      {
+        "bank": "INTESA SANPAOLO S.P.A.",
+        "accorded": 300000.0,
+        "operating_accorded": 300000.0,
+        "used": 299666.0,
+        "overdrawn": 1331.0,
+        "guaranteed": 0.0,
+        "saturation": 99.88866666666667
+      },
+      {
+        "bank": "BANCO BPM SOCIETA' PER AZIONI",
+        "accorded": 251030.0,
+        "operating_accorded": 251030.0,
+        "used": 251875.0,
+        "overdrawn": 894.0,
+        "guaranteed": 0.0,
+        "saturation": 100.33661315380631
+      },
+      {
+        "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+        "accorded": 527788.0,
+        "operating_accorded": 527788.0,
+        "used": 404334.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 76.6091688329405
+      },
+      {
+        "bank": "BANCA CENTROPADANA CREDITO COOPERATIVO SOCIETA' COOPERATIVA",
+        "accorded": 342654.0,
+        "operating_accorded": 342654.0,
+        "used": 342484.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.95038727112481
+      },
+      {
+        "bank": "BCC DI MILANO SOCIETA' COOPERATIVA",
+        "accorded": 100000.0,
+        "operating_accorded": 100000.0,
+        "used": 99069.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 99.069
+      },
+      {
+        "bank": "BANCA IFIS SPA",
+        "accorded": 55875.0,
+        "operating_accorded": 55875.0,
+        "used": 55875.0,
+        "overdrawn": 0.0,
+        "guaranteed": 0.0,
+        "saturation": 100.0
+      }
+    ],
+    "guarantees": [
+      {
+        "bank": "INTESA SANPAOLO S.P.A.",
+        "value": 1010000.0,
+        "guaranteed_amount": 749165.0
+      },
+      {
+        "bank": "BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI",
+        "value": 519363.0,
+        "guaranteed_amount": 473697.0
+      }
+    ]
+  },
+  "trends": {
+    "operating_accorded": "non determinabile",
+    "used": "non determinabile",
+    "overdrawn": "non determinabile"
+  },
+  "anomalies": [
+    {
+      "code": "OVERDRAWN",
+      "severity": "medium",
+      "message": "Sconfini rilevati"
+    },
+    {
+      "code": "SATURATION_90",
+      "severity": "medium",
+      "message": "Saturazione superiore al 90%"
+    }
+  ],
+  "score": 86,
+  "rating": "AA",
+  "blocked": false,
+  "audit": [
+    {
+      "severity": "WARNING",
+      "code": "OVERDRAW_INCONSISTENT",
+      "message": "Sconfino non coerente con utilizzato/accordato: INTESA SANPAOLO S.P.A. 2026-03"
+    }
+  ],
+  "requests": [],
+  "rectifications": []
+}

@@ -1,0 +1,19 @@
+{
+  "company": "GRUPPO ALPE S.R.L.",
+  "location": "MARIANO COMENSE CO",
+  "census_code": "0000010929770963",
+  "exposures": [
+    {"period":"2026-03","intermediary":"BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI","category":"rischi autoliquidanti","facility":"autoliquidanti","accorded":527788,"operating_accorded":527788,"used":404334,"overdrawn":0},
+    {"period":"2026-03","intermediary":"BANCA CENTROPADANA CREDITO COOPERATIVO SOCIETA' COOPERATIVA","category":"rischi autoliquidanti","facility":"autoliquidanti","accorded":342654,"operating_accorded":342654,"used":342484,"overdrawn":0},
+    {"period":"2026-03","intermediary":"INTESA SANPAOLO S.P.A.","category":"rischi autoliquidanti","facility":"autoliquidanti","accorded":300000,"operating_accorded":300000,"used":299666,"overdrawn":1331},
+    {"period":"2026-03","intermediary":"BANCO BPM SOCIETA' PER AZIONI","category":"rischi autoliquidanti","facility":"autoliquidanti","accorded":251030,"operating_accorded":251030,"used":251875,"overdrawn":894},
+    {"period":"2026-03","intermediary":"BCC DI MILANO SOCIETA' COOPERATIVA","category":"rischi autoliquidanti","facility":"autoliquidanti","accorded":100000,"operating_accorded":100000,"used":99069,"overdrawn":0},
+    {"period":"2026-03","intermediary":"BANCA IFIS SPA","category":"rischi a scadenza","facility":"a scadenza","accorded":55875,"operating_accorded":55875,"used":55875,"overdrawn":0}
+  ],
+  "guarantees": [
+    {"period":"2026-03","intermediary":"INTESA SANPAOLO S.P.A.","guarantor":"MCC / GARANTI","value":1010000,"guaranteed_amount":749165},
+    {"period":"2026-03","intermediary":"BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI","guarantor":"GARANTI","value":519363,"guaranteed_amount":473697}
+  ],
+  "information_requests": [],
+  "rectifications": []
+}
